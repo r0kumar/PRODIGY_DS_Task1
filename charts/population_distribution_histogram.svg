@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" style="font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#fff">
+<rect width="920" height="460" rx="12" fill="#fff" stroke="#E2E8F0"/>
+<text x="48" y="42" font-size="20" font-weight="700" fill="#0F172A">Distribution of Country Populations in 2024 (Log-Scale Histogram)</text>
+<text x="48" y="65" font-size="13" fill="#64748B">Continuous variable across 217 countries | Mean (37.41M) is 5.7× Median (6.59M)</text>
+<line x1="70" y1="374.0" x2="882" y2="374.0" stroke="#E2E8F0"/>
+<text x="60" y="378.0" font-size="11.5" fill="#64748B" text-anchor="end">0</text>
+<line x1="70" y1="319.2" x2="882" y2="319.2" stroke="#E2E8F0"/>
+<text x="60" y="323.2" font-size="11.5" fill="#64748B" text-anchor="end">10</text>
+<line x1="70" y1="264.4" x2="882" y2="264.4" stroke="#E2E8F0"/>
+<text x="60" y="268.4" font-size="11.5" fill="#64748B" text-anchor="end">20</text>
+<line x1="70" y1="209.6" x2="882" y2="209.6" stroke="#E2E8F0"/>
+<text x="60" y="213.6" font-size="11.5" fill="#64748B" text-anchor="end">30</text>
+<line x1="70" y1="154.8" x2="882" y2="154.8" stroke="#E2E8F0"/>
+<text x="60" y="158.8" font-size="11.5" fill="#64748B" text-anchor="end">40</text>
+<line x1="70" y1="100.0" x2="882" y2="100.0" stroke="#E2E8F0"/>
+<text x="60" y="104.0" font-size="11.5" fill="#64748B" text-anchor="end">50</text>
+<rect x="72.0" y="368.5" width="63.7" height="5.5" rx="3" fill="#2563EB" opacity="0.88"><title>3.2K–10.0K: 1</title></rect>
+<text x="103.8" y="362.5" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">1</text>
+<rect x="139.7" y="357.6" width="63.7" height="16.4" rx="3" fill="#2563EB" opacity="0.88"><title>10.0K–31.6K: 3</title></rect>
+<text x="171.5" y="351.6" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">3</text>
+<rect x="207.3" y="269.9" width="63.7" height="104.1" rx="3" fill="#2563EB" opacity="0.88"><title>31.6K–100.0K: 19</title></rect>
+<text x="239.2" y="263.9" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">19</text>
+<rect x="275.0" y="280.8" width="63.7" height="93.2" rx="3" fill="#2563EB" opacity="0.88"><title>100.0K–316.2K: 17</title></rect>
+<text x="306.8" y="274.8" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">17</text>
+<rect x="342.7" y="280.8" width="63.7" height="93.2" rx="3" fill="#2563EB" opacity="0.88"><title>316.2K–1.00M: 17</title></rect>
+<text x="374.5" y="274.8" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">17</text>
+<rect x="410.3" y="237.0" width="63.7" height="137.0" rx="3" fill="#2563EB" opacity="0.88"><title>1.00M–3.16M: 25</title></rect>
+<text x="442.2" y="231.0" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">25</text>
+<rect x="478.0" y="149.3" width="63.7" height="224.7" rx="3" fill="#2563EB" opacity="0.88"><title>3.16M–10.00M: 41</title></rect>
+<text x="509.8" y="143.3" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">41</text>
+<rect x="545.7" y="132.9" width="63.7" height="241.1" rx="3" fill="#2563EB" opacity="0.88"><title>10.00M–31.62M: 44</title></rect>
+<text x="577.5" y="126.9" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">44</text>
+<rect x="613.3" y="187.7" width="63.7" height="186.3" rx="3" fill="#2563EB" opacity="0.88"><title>31.62M–100.00M: 34</title></rect>
+<text x="645.2" y="181.7" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">34</text>
+<rect x="681.0" y="302.8" width="63.7" height="71.2" rx="3" fill="#2563EB" opacity="0.88"><title>100.00M–316.23M: 13</title></rect>
+<text x="712.8" y="296.8" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">13</text>
+<rect x="748.7" y="368.5" width="63.7" height="5.5" rx="3" fill="#2563EB" opacity="0.88"><title>316.23M–1.00B: 1</title></rect>
+<text x="780.5" y="362.5" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">1</text>
+<rect x="816.3" y="363.0" width="63.7" height="11.0" rx="3" fill="#2563EB" opacity="0.88"><title>1.00B–3.16B: 2</title></rect>
+<text x="848.2" y="357.0" font-size="11.5" font-weight="700" fill="#1E293B" text-anchor="middle">2</text>
+<text x="137.7" y="396" font-size="11.5" fill="#334155" text-anchor="middle">10K</text>
+<text x="273.0" y="396" font-size="11.5" fill="#334155" text-anchor="middle">100K</text>
+<text x="408.3" y="396" font-size="11.5" fill="#334155" text-anchor="middle">1M</text>
+<text x="543.7" y="396" font-size="11.5" fill="#334155" text-anchor="middle">10M</text>
+<text x="679.0" y="396" font-size="11.5" fill="#334155" text-anchor="middle">100M</text>
+<text x="814.3" y="396" font-size="11.5" fill="#334155" text-anchor="middle">1B</text>
+<line x1="519.1" y1="100" x2="519.1" y2="374" stroke="#059669" stroke-width="2" stroke-dasharray="6,4"/>
+<rect x="415.1" y="106" width="98" height="22" rx="4" fill="#ECFDF5" stroke="#059669"/>
+<text x="464.1" y="121" font-size="11" font-weight="700" fill="#059669" text-anchor="middle">Median: 6.59M</text>
+<line x1="621.2" y1="100" x2="621.2" y2="374" stroke="#DC2626" stroke-width="2" stroke-dasharray="6,4"/>
+<rect x="627.2" y="106" width="98" height="22" rx="4" fill="#FEF2F2" stroke="#DC2626"/>
+<text x="676.2" y="121" font-size="11" font-weight="700" fill="#DC2626" text-anchor="middle">Mean: 37.41M</text>
+<line x1="70" y1="374" x2="882" y2="374" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="476.0" y="426" font-size="12.5" font-weight="600" fill="#475569" text-anchor="middle">Population in 2024 (log₁₀ scale)</text>
+<text x="22" y="237.0" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" transform="rotate(-90 22 237.0)">Number of Countries</text>
+</svg>
